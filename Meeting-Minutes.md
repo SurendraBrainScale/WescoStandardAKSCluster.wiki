@@ -20,7 +20,7 @@ Agenda Item 1 | • Terraform Modules Standardization
 | In-progress| 1. Implementing the single main.tf file using tfvars for multi environment.| Surendra | TBD |
 | In-progress| 2. Add the src(github) path in the terraform modules.| Surendra | TBD |
 | In-progress| 3. Terraform files storing in the terraform cloud and run it from the cloud| Surendra | TBD |
-| In-progress| 4. | Surendra | TBD |
+| In-progress| 4. Controlling the environments using the github actions(dev,prod,qa)| Surendra | TBD |
 
 ## Other Notes & Information
 N/A
